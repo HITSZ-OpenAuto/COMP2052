@@ -27,17 +27,17 @@
   - 老师提供的资料比较多，比如一些电子课本、章节拓展练习。课件里也会补充比较多的算法题供大家思考。
   - 非常认真负责，每节实验课都会赶到现场，和实验老师共同检查大家的实验。
 
-## 教材
-<!-- TOML-SECTION: title="教材" -->
+## 教材和参考书
+<!-- TOML-SECTION: title="教材和参考书" -->
 
-<!-- TOML-ITEM: id="item-教材-1" -->
+<!-- TOML-ITEM: id="item-教材和参考书-1" -->
 
-- **数据结构（C 语言版）**（严蔚敏 / 清华大学出版社 / textbook）
-- **算法导论 Introduction to Algorithms**（Thomas H. Cormen / Charles E. Leiserson / Ronald L. Rivest / Clifford Stein / 殷建平 等译 / 机械工业出版社 / 第 3 版 / textbook）
-- **数据结构与智能算法**（张海军 / 马江虹 / 张正 / 清华大学出版社 / textbook）
-- **数据结构与算法**（廖明宏 / 郭福顺 / 张岩 / 李秀坤 / 高等教育出版社 / 第 4 版 / textbook）
-- **Fundamentals of Data Structures in C**（Ellis Horawitz / Sartaj Sahni / Susan Anderson-Freed / 李建中 等译 / 清华大学出版社 / 第 2 版 / textbook）
-- **Data Structures, Algorithms, and Applications in C++**（Sartaj Sahni / 汪诗林 / 孙晓东 译 / 机械工业出版社 / textbook）
+- 数据结构（C 语言版）/严蔚敏著，北京：清华大学出版社，2021.6.1，ISBN：9787302147510
+- 算法导论Introduction to Algorithms/Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein 著，殷建平、徐云、王刚、刘晓尧、苏明、邹恒明、王志宏译-3版，北京：机械工业出版社，2012.12.1，ISBN：9787111407010
+- 数据结构与智能算法/张海军，马江虹，张正著,北京：清华大学出版社，2025.3.1，ISBN:9787302684381
+- 数据结构与算法/廖明宏, 郭福顺, 张岩, 李秀坤著，-4版，北京：高等教育出版社，2007.11
+- Fundamentals of Data Structures in C/Ellis Horawitz, Sartaj Sahni, Susan Anderson-Freed著, 李建中, 张岩, 李治军译，-2 版，北京：清华大学出版社，2009，ISBN：9787302186960
+- Data Structures, Algorithms, and Applications in C++/Sartaj Sahni著, 汪诗林, 孙晓东译，北京：机械工业出版社，2019.9，ISBN：9787111496007
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
